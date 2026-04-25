@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312277762325",
+    "project_id": "bamboo-food-journal-app",
+    "storage_bucket": "bamboo-food-journal-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312277762325:android:5b3a625bf4af73a1eda91c",
+        "android_client_info": {
+          "package_name": "com.example.intake_food_journal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATms6Uf-ZcYcQZ9LmRGULvgSNXhvUk2Nk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
