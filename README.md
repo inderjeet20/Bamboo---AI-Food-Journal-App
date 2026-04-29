@@ -25,6 +25,25 @@ Bamboo is a Flutter-based food journal that turns free‑form meal notes into nu
 - **Offline‑first**: Local persistence via SharedPreferences keeps the app usable without cloud setup.
 - **Plan screen**: Free vs Pro plan UI with pricing and feature callouts (local toggle only).
 
+## 📸 Screenshots
+<table>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/e1d32280-8b2c-400e-b75c-6a979bddcd61" height="500"/></td>
+<td><img src="https://github.com/user-attachments/assets/c70160d9-4536-4c17-8607-bfd1514c39ad" height="500"/></td>
+<td><img src="https://github.com/user-attachments/assets/bdf681e0-0d71-4def-ab9f-0dfc3bd282b6" height="500"/></td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/user-attachments/assets/7a5a4eeb-72d8-4ee5-969e-df99a14e74bc" height="500"/></td>
+<td><img src="https://github.com/user-attachments/assets/f36fcec6-f8ca-4231-b956-ee00463ca108" height="500"/></td>
+<td><img src="https://github.com/user-attachments/assets/f9e08380-567b-4f8e-b559-ba42e41732f4" height="500"/></td>
+</tr>
+</table>
+
+
+
+
+
 ## Tech stack
 - **Flutter / Dart** for UI and state management.
 - **Firebase Auth + Google Sign‑In** for authentication.
